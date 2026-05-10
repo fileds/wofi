@@ -1,0 +1,52 @@
+/* ~/.config/wofi/style.css — Tokyo Night Storm */
+
+* {
+    font-family: JetBrains Mono;
+    font-size: 13px;
+}
+
+window {
+    background-color: #24283b; /* bg0 */
+    color:            #a9b1d6; /* fg  */
+    border:           2px solid #3a405e; /* bg4 */
+    border-radius:    8px;
+}
+
+#input {
+    background-color: #282d42; /* bg1 */
+    color:            #a9b1d6; /* fg  */
+    border:           1px solid #453b6a; /* grey */
+    border-radius:    4px;
+    padding:          6px 10px;
+    margin:           6px;
+}
+
+#input:focus {
+    border-color: #7aa2f7; /* blue */
+}
+
+#scroll {
+    margin: 0 4px 4px 4px;
+}
+
+#entry {
+    padding:       6px 10px;
+    border-radius: 4px;
+}
+
+#entry:selected {
+    background-color: #3a405e; /* bg4 */
+    color:            #7aa2f7; /* blue */
+}
+
+#text {
+    color: #a9b1d6; /* fg */
+}
+
+#text:selected {
+    color: #7aa2f7; /* blue */
+}
+
+#img {
+    margin-right: 6px;
+}
